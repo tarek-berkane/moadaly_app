@@ -53,7 +53,8 @@ class YearsArea extends StatelessWidget {
             YearGrade("Licence", specialitiesYear['licence']!),
 
           if (specialitiesYear['master']!.isNotEmpty)
-            YearGrade("Master Bouira", specialitiesYear['master']!),
+             for(int i=0;i<universities.length;i++)
+                YearGrade("Master ${universities[i]}", specialitiesYear['master']![i].split(","))
           // Padding(
           //   padding: const EdgeInsets.symmetric(horizontal: 15.0),
           //   child: Wrap(
@@ -65,7 +66,7 @@ class YearsArea extends StatelessWidget {
           //     ],
           //   ),
           // ),
-          const SizedBox(height: 10)
+          //  const SizedBox(height: 10)
         ],
       ),
     );
