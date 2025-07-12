@@ -10,10 +10,24 @@ const specialities = [
   "M2GSI",
   "M2ISIL"
 ];
-
-const Map<String, List<String>> info_specialities = {
-  "licence": ["L1MI", "L2Info", "L3ISIL", "L3SI"],
-  "master": [
+const List<String> skikda = [
+    "M1GLAA",
+    "M2GLAA",
+    "M1SIAA",
+    "M2SIAA",
+    "M1IA",
+    "M2IA",
+    "M1SI",
+    "M1RSD",
+    "M2SI",
+    "M2RSD"
+];
+const List<String> universities= [
+    "Université Bouira",
+    "Université Skikda",
+    
+];
+const List<String> bouira = [
     "M1GSI",
     "M2GSI",
     "M1ISIL",
@@ -23,8 +37,17 @@ const Map<String, List<String>> info_specialities = {
     "M1GSI old",
     "M1ISIL old",
     "M2GSI old",
-    "M2ISIL old"
+    "M2ISIL old",
+];
+const Map<String, List<String>> info_specialities = {
+  "licence": ["L1MI", "L2Info", "L3ISIL", "L3SI"],
+  "master": [ 
+    "M1GSI,M2GSI,M1ISIL,M2ISIL,M1IA,M2IA,M1GSI old,M1ISIL old,M2GSI old,M2ISIL old ", // specialities bouira
+     "M1GLAA,M2GLAA,M1SIAA,M2SIAA,M1_IA,M2_IA,M1SI,M1RSD,M2SI,M2RSD"  // specialities Skikda
+    
+
   ],
+ 
 };
 
 const Map<String, List<String>> st_specialities = {

@@ -41,6 +41,11 @@ class AboutTextProvider {
     'fullName': "Sofiane Mekroud",
     'bio': 'Designer\n A student of information technology ',
   };
+    static const dev6 = {
+    'fullName': "Abderrahmane Laidi sista",
+    "github": "Abderrahmane-Laidisista",
+    'bio': 'Software engineering student | Mobile app developper',
+  };
 }
 
 Future _launchURL(_url) async =>
@@ -137,6 +142,11 @@ class AboutScreen extends StatelessWidget {
                         fullName:
                             getTextOrNull(AboutTextProvider.dev4['fullName']),
                         srcImg: 'assets/images/f2.jpg'),
+                    bioCard(
+                        bio: getTextOrNull(AboutTextProvider.dev6['bio']),
+                        fullName:
+                            getTextOrNull(AboutTextProvider.dev6['fullName']),
+                        srcImg: 'assets/images/f5.jpg'),
                   ],
                 ),
               ),
