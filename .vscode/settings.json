@@ -1,0 +1,15 @@
+{
+    "cSpell.words": [
+        "Bouira",
+        "Coef",
+        "licence",
+        "Moadaly",
+        "poids"
+    ],
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.expand": false,
+    "explorer.fileNesting.patterns": {
+        "*.dart": "${capture}.g.dart, ${capture}.freezed.dart",
+        "*_bloc.dart": "${capture}_event.dart, ${capture}_state.dart",
+    },
+}

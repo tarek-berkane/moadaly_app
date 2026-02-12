@@ -1,0 +1,264 @@
+[
+   {
+      "name": "L1Info",
+      "fullname": "Informatique",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2025",
+      "expired": "",
+      "cycle": "licence",
+      "level": "1",
+      "branch": "Informatique",
+      "universities": [],
+      "path": "assets/json/items/L1Info2025.json"
+   },
+   {
+      "name": "L2Info2025",
+      "fullname": "Informatique",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2025",
+      "expired": "",
+      "cycle": "licence",
+      "level": "2",
+      "branch": "Informatique",
+      "universities": [],
+      "path": "assets/json/items/L2Info-new.json"
+   },
+   {
+      "name": "L2Info",
+      "fullname": "Informatique",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2018",
+      "expired": "2025",
+      "cycle": "licence",
+      "level": "2",
+      "branch": "Informatique",
+      "universities": [],
+      "path": "assets/json/items/L2Info.json"
+   },
+   {
+      "name": "L3SI new",
+      "fullname": "Systèmes Informatiques",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2025",
+      "expired": "",
+      "cycle": "licence",
+      "level": "3",
+      "branch": "Informatique",
+      "universities": [],
+      "path": "assets/json/items/L3SI-new.json"
+   },
+   {
+      "name": "L3ISIL",
+      "fullname": "Ingénierie des Systèmes d’Information et du Logiciel",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2023",
+      "expired": "",
+      "cycle": "licence",
+      "level": "3",
+      "branch": "Informatique",
+      "universities": [],
+      "path": "assets/json/items/L3ISIL.json"
+   },
+   {
+      "name": "L3SI",
+      "fullname": "Systèmes Informatiques",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2018",
+      "expired": "",
+      "cycle": "licence",
+      "level": "3",
+      "branch": "Informatique",
+      "universities": [],
+      "path": "assets/json/items/L3SI.json"
+   },
+   {
+      "name": "M1IA",
+      "fullname": "Intelligence artificielle",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2025",
+      "expired": "",
+      "cycle": "master",
+      "level": "1",
+      "branch": "Informatique",
+      "universities": [],
+      "path": "assets/json/items/M1IA.json"
+   },
+   {
+      "name": "M1GSI",
+      "fullname": "Ingénierie des Systèmes Informatiques",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2023",
+      "expired": "",
+      "cycle": "master",
+      "level": "1",
+      "branch": "Informatique",
+      "universities": [
+         "Bouira university"
+      ],
+      "path": "assets/json/items/M1GSI.json"
+   },
+   {
+      "name": "M1ISIL",
+      "fullname": "Ingénierie des Systèmes d’Information et du Logiciel",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2023",
+      "expired": "",
+      "cycle": "master",
+      "level": "1",
+      "branch": "Informatique",
+      "universities": [
+         "Bouira university"
+      ],
+      "path": "assets/json/items/M1ISIL.json"
+   },
+   {
+      "name": "M2IA",
+      "fullname": "Intelligence artificielle",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2026",
+      "expired": "",
+      "cycle": "master",
+      "level": "2",
+      "branch": "Informatique",
+      "universities": [],
+      "path": "assets/json/items/M2IA.json"
+   },
+   {
+      "name": "M2IA OLD",
+      "fullname": "Intelligence artificielle",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2025",
+      "expired": "2026",
+      "cycle": "master",
+      "level": "2",
+      "branch": "Informatique",
+      "universities": [
+         "Bouira university"
+      ],
+      "path": "assets/json/items/M2IA.old.json"
+   },
+   {
+      "name": "M2GSI",
+      "fullname": "Ingénierie des Systèmes Informatiques",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2023",
+      "expired": "",
+      "cycle": "master",
+      "level": "2",
+      "branch": "Informatique",
+      "universities": [
+         "Bouira university"
+      ],
+      "path": "assets/json/items/M2GSI.json"
+   },
+   {
+      "name": "M2ISIL",
+      "fullname": "Ingénierie des Systèmes d’Information et du Logiciel",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2023",
+      "expired": "",
+      "cycle": "master",
+      "level": "2",
+      "branch": "Informatique",
+      "universities": [
+         "Bouira university"
+      ],
+      "path": "assets/json/items/M2ISIL.json"
+   },
+   {
+      "name": "L1Math",
+      "fullname": "Mathematiques",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2025",
+      "expired": "",
+      "cycle": "licence",
+      "level": "1",
+      "branch": "Mathematiques",
+      "universities": [],
+      "path": "assets/json/items/L1Math.json"
+   },
+   {
+      "name": "L2Math",
+      "fullname": "Mathematiques",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2025",
+      "expired": "",
+      "cycle": "licence",
+      "level": "2",
+      "branch": "Mathematiques",
+      "universities": [],
+      "path": "assets/json/items/L2Math.json"
+   },
+   {
+      "name": "L3Math",
+      "fullname": "Mathematiques",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2025",
+      "expired": "",
+      "cycle": "licence",
+      "level": "3",
+      "branch": "Mathematiques",
+      "universities": [],
+      "path": "assets/json/items/L3Math.json"
+   },
+   {
+      "name": "L1MI",
+      "fullname": "Mathématique/Informatique",
+      "domain": "Mathematiques et Informatique",
+      "startdate": "2018",
+      "expired": "2025",
+      "cycle": "licence",
+      "level": "1",
+      "branch": "Tronc commun Math/Informatique",
+      "universities": [],
+      "path": "assets/json/items/L1MI.json"
+   },
+   {
+      "name": "L1SM",
+      "fullname": "Science de la matière",
+      "domain": "Science de la matière",
+      "startdate": "2025",
+      "expired": "",
+      "cycle": "licence",
+      "level": "1",
+      "branch": "Science de la matière",
+      "universities": [],
+      "path": "assets/json/items/L1SM.json"
+   },
+   {
+      "name": "L1SM OLD",
+      "fullname": "Science de la matière",
+      "domain": "Science de la matière",
+      "startdate": "2018",
+      "expired": "2025",
+      "cycle": "licence",
+      "level": "1",
+      "branch": "Science de la matière",
+      "universities": [],
+      "path": "assets/json/items/L1SM.old.json"
+   },
+   {
+      "name": "L1ST",
+      "fullname": "Science et Technologie",
+      "domain": "Science et Technologie",
+      "startdate": "2025",
+      "expired": "",
+      "cycle": "licence",
+      "level": "1",
+      "branch": "Science et Technologie",
+      "universities": [],
+      "path": "assets/json/items/L1ST.json"
+   },
+   {
+      "name": "L1ST-OLD",
+      "fullname": "Science et Technologie",
+      "domain": "Science et Technologie",
+      "startdate": "2018",
+      "expired": "2025",
+      "cycle": "licence",
+      "level": "1",
+      "branch": "Science et Technologie",
+      "universities": [],
+      "path": "assets/json/items/L1ST.old.json"
+   }
+]
