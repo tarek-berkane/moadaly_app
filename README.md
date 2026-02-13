@@ -4,7 +4,7 @@
 
 * فيه جزئية خاصة بتخصصات الماستر في الإعلام الآلي بالبويرة،
 
-apk : [moadaly_app](https://drive.google.com/file/d/1bb2PToHU4kCU2Vi3AocOX97UP7AKpUp3/view?usp=sharing)
+apk : [moadaly_app](https://play.google.com/store/apps/details?id=com.DevDZBouira.moadaly_app&hl=en)
 
 Try it :[moadaly-web](https://madjsmail.github.io/moadaly/) 
 
