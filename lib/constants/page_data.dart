@@ -46,6 +46,13 @@ final List<Map<String, dynamic>> CONTRIBUTORS_DATA = [
     "github_link": null,
     "website_link": null,
   },
+  {
+    "full_name": "SifouByte",
+    "biography": "",
+    "image_path": "assets/images/contributors/i4.png",
+    "github_link": "https://github.com/SifouByte",
+    "website_link": null,
+  },
 ];
 
 final List<Map<String, dynamic>> RESOURCES_DATA = [
