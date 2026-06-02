@@ -249,16 +249,28 @@
       "universities": [],
       "path": "assets/json/items/L1ST.json"
    },
-   {
-      "name": "L1ST-OLD",
-      "fullname": "Science et Technologie",
-      "domain": "Science et Technologie",
-      "startdate": "2018",
-      "expired": "2025",
-      "cycle": "licence",
-      "level": "1",
-      "branch": "Science et Technologie",
-      "universities": [],
-      "path": "assets/json/items/L1ST.old.json"
-   }
+    {
+       "name": "L1ST-OLD",
+       "fullname": "Science et Technologie",
+       "domain": "Science et Technologie",
+       "startdate": "2018",
+       "expired": "2025",
+       "cycle": "licence",
+       "level": "1",
+       "branch": "Science et Technologie",
+       "universities": [],
+       "path": "assets/json/items/L1ST.old.json"
+    },
+    {
+       "name": "L2ELN",
+       "fullname": "Electronique",
+       "domain": "Science et Technologie",
+       "startdate": "2026",
+       "expired": "",
+       "cycle": "licence",
+       "level": "2",
+       "branch": "Electronique",
+       "universities": [],
+       "path": "assets/json/items/L2ELN.json"
+    }
 ]
